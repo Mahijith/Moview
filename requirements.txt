@@ -1,0 +1,16 @@
+pandas
+seaborn
+sqlalchemy
+matplotlib
+numpy==1.24.4
+pandas
+scikit-learn
+scipy
+scikit-surprise
+joblib
+fastapi
+uvicorn
+streamlit
+python-multipart
+requests
+tqdm
